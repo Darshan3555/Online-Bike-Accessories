@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini Shop with Cart & Checkout</title>
+  <link rel="stylesheet" href="Cate.css" />
+</head>
+<body>
+
+<h2>🏍️ Bike Accessories Store</h2>
+
+<div id="category-filters"></div>
+<div id="product-list"></div>
+<div id="cart-summary">
+  <h3>Your Cart 🛒</h3>
+  <ul id="cart-items"></ul>
+  <p id="cart-total">Total: ₹0</p>
+  <form action="checkout.html" method="get" target="_blank">
+    <button type="submit" id="checkout-btn" disabled>Checkout</button>
+  </form>
+</div>
+
+<!-- Modal for Size & Gender Selection -->
+<div id="confirm-modal" class="modal hidden">
+  <div class="modal-content">
+    <h3>Confirm Add to Cart</h3>
+
+    <div id="helmet-options" style="display: none;">
+      <label>Size:
+        <select id="size-select">
+          <option value="">Select size</option>
+          <option value="Small">Small</option>
+          <option value="Medium">Medium</option>
+          <option value="Large">Large</option>
+        </select>
+      </label>
+      <label>Gender:
+        <select id="gender-select">
+          <option value="">Select gender</option>
+          <option value="Unisex">Unisex</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+        </select>
+      </label>
+    </div>
+
+    <button id="confirm-add-btn">✅ Confirm Add</button>
+    <button onclick="document.getElementById('confirm-modal').classList.add('hidden')">❌ Cancel</button>
+  </div>
+</div>
+
+
+
+<script src="Cate.js"></script>
+</body>
+</html>

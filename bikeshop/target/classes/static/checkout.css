@@ -1,0 +1,179 @@
+/* Import a sleek modern font */
+@import
+url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap');
+/* Body Background */
+body {
+font-family: 'Outfit', sans-serif;
+background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+margin: 0;
+padding: 20px;
+color: #2c3e50;
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+overflow-x: hidden;
+animation: fadeInBody 1.2s ease-in-out forwards;
+}
+@keyframes fadeInBody {
+from {
+opacity: 0;
+transform: scale(1.05);
+}
+to {
+opacity: 1;
+transform: scale(1);
+}
+}
+/* Checkout Container */
+.checkout-container {
+max-width: 650px;
+width: 100%;
+background: rgba(255, 255, 255, 0.95);
+padding: 45px 40px;
+border-radius: 25px;
+box-shadow:
+0 8px 30px rgba(0, 0, 0, 0.15),
+inset 0 0 30px rgba(255, 255, 255, 0.4);
+backdrop-filter: blur(12px);
+position: relative;
+animation: slideIn 0.9s ease-out forwards;
+transform: translateY(20px);
+}
+@keyframes slideIn {
+to {
+transform: translateY(0);
+}
+}
+/* Title with shimmer gradient */
+.checkout-container h2 {
+text-align: center;
+margin-bottom: 35px;
+font-weight: 800;
+font-size: 2.5rem;
+background: linear-gradient(to right, #00c9ff, #92fe9d);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+animation: shimmer 3s infinite linear;
+}
+@keyframes shimmer {
+0% { background-position: -500px 0; }
+100% { background-position: 500px 0; }
+}
+/* Checkout List */
+.checkout-list {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+/* Checkout Item */
+.checkout-item {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: #ffffff;
+padding: 16px 20px;
+border-radius: 15px;
+margin-bottom: 18px;
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+transition: all 0.3s ease;
+animation: floatIn 0.6s ease forwards;
+}
+@keyframes floatIn {
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+.checkout-item:hover {
+transform: translateY(-4px);
+box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+.checkout-item span {
+flex: 1;
+font-size: 1.1rem;
+font-weight: 600;
+color: #333;
+}
+/* Remove Button */
+.remove-button {
+background: linear-gradient(135deg, #ff6a00, #ee0979);
+border: none;
+padding: 10px 20px;
+color: #fff;
+font-weight: 700;
+border-radius: 30px;
+cursor: pointer;
+font-size: 0.9rem;
+text-transform: uppercase;
+transition: all 0.3s ease;
+box-shadow: 0 0 12px rgba(255, 105, 135, 0.5);
+}
+.remove-button:hover {
+transform: scale(1.05);
+background: linear-gradient(135deg, #ee0979, #ff6a00);
+box-shadow: 0 0 20px rgba(255, 105, 135, 0.8);
+}
+.remove-button:active {
+transform: scale(0.95);
+}
+/* Total Amount */
+.total-amount {
+font-size: 1.7rem;
+font-weight: 700;
+text-align: right;
+margin-top: 25px;
+color: #222;
+animation: fadeUp 1s ease forwards;
+}
+@keyframes fadeUp {
+0% {
+opacity: 0;
+transform: translateY(25px);
+}
+100% {
+opacity: 1;
+transform: translateY(0);
+}
+}
+/* Proceed Button with Glowing Effect */
+.btn-glow {
+display: block;
+width: 100%;
+margin-top: 35px;
+padding: 15px;
+background: linear-gradient(to right, #00f2fe, #4facfe);
+color: #fff;
+text-align: center;
+text-decoration: none;
+border-radius: 50px;
+font-size: 1.1rem;
+font-weight: 700;
+letter-spacing: 0.05em;
+box-shadow: 0 0 20px rgba(79, 172, 254, 0.5);
+transition: all 0.4s ease;
+animation: glowPulse 2s infinite ease-in-out;
+}
+.btn-glow:hover {
+transform: scale(1.05);
+box-shadow: 0 0 30px rgba(0, 242, 254, 0.7);
+}
+.btn-glow:active {
+transform: scale(0.95);
+}
+@keyframes glowPulse {
+0% {
+box-shadow: 0 0 15px rgba(0, 242, 254, 0.4);
+}
+50% {
+box-shadow: 0 0 30px rgba(0, 242, 254, 0.8);
+}
+100% {
+box-shadow: 0 0 15px rgba(0, 242, 254, 0.4);
+}
+}
+

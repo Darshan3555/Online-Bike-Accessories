@@ -1,0 +1,119 @@
+/* ---------------------------
+  Google Fonts
+---------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* ---------------------------
+  Body Styling
+---------------------------- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #a1c4fd, #c2e9fb, #d4fc79, #96e6a1);
+  background-size: 600% 600%;
+  animation: gradientBG 15s ease infinite;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Gradient Animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  25% { background-position: 50% 50%; }
+  50% { background-position: 100% 50%; }
+  75% { background-position: 50% 0%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ---------------------------
+  Form Container
+---------------------------- */
+.form-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 35px 30px;
+  border-radius: 15px;
+  width: 330px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  animation: fadeIn 0.8s ease;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------------------
+  Form Elements
+---------------------------- */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(200, 200, 200, 0.6);
+  background: #ffffff; /* Changed from translucent to solid white */
+  color: #333;
+  outline: none;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+input:focus {
+  border-color: #00c6ff;
+  box-shadow: 0 0 5px rgba(0, 198, 255, 0.3);
+}
+
+/* ---------------------------
+  Button Styling
+---------------------------- */
+button {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(to right, #0072ff, #00c6ff);
+  transform: scale(1.02);
+}
+
+/* ---------------------------
+  Toggle Text
+---------------------------- */
+.toggle {
+  text-align: center;
+  font-size: 14px;
+  color: #f0f0f0;
+  margin-top: 10px;
+}
+
+.toggle a {
+  color: #00e0ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.toggle a:hover {
+  text-decoration: underline;
+}

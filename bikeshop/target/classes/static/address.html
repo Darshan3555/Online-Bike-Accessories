@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Address</title>
+    <link rel="stylesheet" href="address.css">
+</head>
+<body class="address-page">
+<div class="address-form-container">
+    <h2>📬 Enter Delivery Address</h2>
+    <input type="text" id="fullName" placeholder="Full Name" />
+    <input type="text" id="street" placeholder="Street Address" />
+    <input type="text" id="city" placeholder="City" />
+    <input type="text" id="pincode" placeholder="Pincode" />
+    <button id="placeOrderBtn" class="btn-glow">Place Order</button>
+</div>
+
+<!-- Alert container -->
+<div id="animatedAlert"></div>
+
+<script>
+    const alertBox = document.getElementById('animatedAlert');
+
+    function showAlert(message, duration = 3000) {
+      alertBox.textContent = message;
+      alertBox.classList.add('show');
+
+      setTimeout(() => {
+        alertBox.classList.remove('show');
+      }, duration);
+    }
+
+    document.getElementById("placeOrderBtn").addEventListener("click", function () {
+      const fullName = document.getElementById("fullName").value.trim();
+      const street = document.getElementById("street").value.trim();
+      const city = document.getElementById("city").value.trim();
+      const pincode = document.getElementById("pincode").value.trim();
+
+      if (!fullName || !street || !city || !pincode) {
+        showAlert("⚠️ Please fill in all the fields before placing the order.");
+        return;
+      }
+
+      // Redirect to order page if all fields are filled
+      window.location.href = "order.html";
+    });
+</script>
+</body>
+</html>
